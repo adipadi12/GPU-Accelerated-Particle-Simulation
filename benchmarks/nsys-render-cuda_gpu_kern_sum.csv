@@ -1,0 +1,4 @@
+Time (%),Total Time (ns),Instances,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Name
+56.7,150934433,960,157223.4,129712.0,4896,418689,147569.8,"void flux::<unnamed>::step_independent<(bool)0, flux::gpu::AosView<flux::Particle>>(T2, unsigned long, flux::Parameters, flux::Vertex *)"
+30.9,82329450,480,171519.7,149232.5,5408,450369,159803.7,"void flux::<unnamed>::step_independent<(bool)1, flux::gpu::AosView<flux::Particle>>(T2, unsigned long, flux::Parameters, flux::Vertex *)"
+12.4,33045267,480,68844.3,51808.0,1920,192352,66061.8,"void flux::<unnamed>::pack_vertices_kernel<flux::gpu::AosView<flux::Particle>>(T1, flux::Vertex *, unsigned long)"

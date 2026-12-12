@@ -1,0 +1,3 @@
+count,backend,block,mode,warmup,repeats,step_median_ms,step_p95_ms,kernel_median_ms,kernel_p95_ms,h2d_median_ms,d2h_median_ms,read_median_ms,total_median_ms,total_p95_ms,particles_per_second,device_bytes,kernel_speedup,total_speedup
+2048,cpu-grid,0,resident,20,100,0.186937,0.257325,0.000000,0.000000,0.000000,0.000000,0.000020,0.186957,0.257345,10954390.581792,0,,
+2048,aos-grid,256,resident,20,100,0.034405,0.078306,0.030512,0.035842,0.008736,0.000000,0.000020,0.034420,0.078326,59500290.528762,2023111,6.126672,5.431639

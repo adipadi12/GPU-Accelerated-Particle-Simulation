@@ -1,0 +1,2 @@
+count,backend,block,mode,warmup,repeats,step_median_ms,step_p95_ms,kernel_median_ms,kernel_p95_ms,h2d_median_ms,d2h_median_ms,read_median_ms,total_median_ms,total_p95_ms,particles_per_second,device_bytes,kernel_speedup,total_speedup
+2048,cpu-brute,0,resident,20,100,4.866743,5.368292,0.000000,0.000000,0.000000,0.000000,0.000020,4.866763,5.368315,420813.588005,0,,
